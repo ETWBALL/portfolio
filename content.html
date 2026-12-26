@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Content I like — Eshan Hussain</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header>
+      <a class="logo" href="index.html"><span class="dot">EH</span>Eshan Hussain</a>
+      <nav aria-label="Primary">
+        <a href="projects.html">Projects</a>
+        <a href="youtube.html">YouTube</a>
+        <a href="content.html" class="cur" aria-current="page">Content I like</a>
+        <a class="pill" href="https://github.com/ETWBALL" rel="noopener noreferrer">GitHub ↗</a>
+      </nav>
+    </header>
+
+    <main class="cwrap" id="main">
+      <h1 class="ctitle">Content I <span class="hl">like</span>.</h1>
+      <p class="lead">Books, manga, and videos that made me better after I read or watched them. The pink ones are the ones I keep coming back to.</p>
+      <p><span class="ph">Example entries only — replace with your real titles</span></p>
+
+      <div class="tabs" role="group" aria-label="Filter content">
+        <button type="button" class="on" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="book" aria-pressed="false">📖 Books</button>
+        <button type="button" data-filter="manga" aria-pressed="false">🗯️ Manga</button>
+        <button type="button" data-filter="video" aria-pressed="false">▶️ Videos</button>
+      </div>
+
+      <!--
+        PLACEHOLDER entries. Replace titles, lengths, and notes with real ones.
+        To add an entry, copy one .ci block:
+          data-kind="book" | "manga" | "video"
+          add class "stand" for a pink standout item
+          optional note goes in <div class="n">...</div>
+        Icon colour classes: .ic.book, .ic.manga, .ic.video
+      -->
+      <div class="clist">
+        <article class="ci" data-kind="book">
+          <div class="ic book" aria-hidden="true">📖</div>
+          <div><b>[Example book title]</b></div>
+          <div class="len">[000 pages]</div>
+        </article>
+
+        <article class="ci stand" data-kind="manga">
+          <div class="ic manga" aria-hidden="true">🗯️</div>
+          <div>
+            <b>[Example manga title]</b>
+            <div class="n">[example note: why this one stuck with me.]</div>
+          </div>
+          <div class="len">[00 volumes]</div>
+        </article>
+
+        <article class="ci" data-kind="video">
+          <div class="ic video" aria-hidden="true">▶️</div>
+          <div><b>[Example YouTube video]</b></div>
+          <div class="len">[00m]</div>
+        </article>
+
+        <article class="ci" data-kind="book">
+          <div class="ic book" aria-hidden="true">📖</div>
+          <div><b>[Example book title]</b></div>
+          <div class="len">[000 pages]</div>
+        </article>
+
+        <article class="ci" data-kind="video">
+          <div class="ic video" aria-hidden="true">▶️</div>
+          <div><b>[Example documentary]</b></div>
+          <div class="len">[0hr 00m]</div>
+        </article>
+
+        <article class="ci stand" data-kind="manga">
+          <div class="ic manga" aria-hidden="true">🗯️</div>
+          <div><b>[Example manga title]</b></div>
+          <div class="len">[00 volumes]</div>
+        </article>
+
+        <article class="ci" data-kind="video">
+          <div class="ic video" aria-hidden="true">▶️</div>
+          <div>
+            <b>[Example YouTube video]</b>
+            <div class="n">[example note.]</div>
+          </div>
+          <div class="len">[00m]</div>
+        </article>
+
+        <article class="ci" data-kind="book">
+          <div class="ic book" aria-hidden="true">📖</div>
+          <div><b>[Example book title]</b></div>
+          <div class="len">[000 pages]</div>
+        </article>
+      </div>
+      <p class="empty-filter" id="filter-empty" hidden>No entries in this filter yet.</p>
+    </main>
+
+    <footer>
+      <span>© 2026 Eshan Hussain</span>
+      <span>
+        <a href="https://github.com/ETWBALL" rel="noopener noreferrer">GitHub</a>
+        ·
+        <a href="https://www.youtube.com/@etw_learns" rel="noopener noreferrer">YouTube</a>
+      </span>
+    </footer>
+  </div>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
